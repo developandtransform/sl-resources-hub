@@ -79,7 +79,8 @@ const ContactSection = () => {
                 <p className="text-muted-foreground font-body">Thank you for reaching out. We'll get back to you within 24 hours.</p>
               </div>
             ) : (
-             <iframe
+              <form onSubmit={handleSubmit} className="bg-card rounded-lg border border-border p-8 shadow-md space-y-5">
+                <iframe
     src="https://api.leadconnectorhq.com/widget/form/dFdc5zQHeJQU0mNyUeTO"
     style="width:100%;height:100%;border:none;border-radius:3px"
     id="inline-dFdc5zQHeJQU0mNyUeTO" 
@@ -98,6 +99,7 @@ const ContactSection = () => {
         >
 </iframe>
 <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+              </form>
             )}
           </div>
         </div>
